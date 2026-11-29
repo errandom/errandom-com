@@ -1,47 +1,48 @@
 {
-  "checkedAt": "2026-11-28T23:41:43.159Z",
+  "checkedAt": "2026-11-29T15:36:02.543Z",
   "results": [
     {
       "id": "ballot",
       "url": "https://www.admin.ch/de/volksabstimmung-vom-29-november-2026",
-      "checkedAt": "2026-11-28T23:41:43.159Z",
+      "checkedAt": "2026-11-29T15:36:02.543Z",
       "state": "available",
-      "hash": "0160dbedff83c9e77c75968ab9625c2685bb708c387d7ae50aef8e440fb9705f"
+      "hash": "13dc6a4b1c9d26fd46b17a0d315a6603a2381b0726101f5cd28c180c0dd40dda"
     },
     {
       "id": "ahv",
       "url": "https://www.admin.ch/de/ahv-zusatzfinanzierung",
-      "checkedAt": "2026-11-28T23:41:43.159Z",
+      "checkedAt": "2026-11-29T15:36:02.543Z",
       "state": "available",
-      "hash": "dbef0ff7406d49b0965d5c0d0dc98dfd0b31cf48ce60107eb69c09351fb1536c"
+      "hash": "42fdde1f86649a3f44692822055ffdda8ae6ec8e7acf27cfee85909c3047826d"
     },
     {
       "id": "feuerwerk",
       "url": "https://www.admin.ch/de/feuerwerksinitiative",
-      "checkedAt": "2026-11-28T23:41:43.159Z",
+      "checkedAt": "2026-11-29T15:36:02.543Z",
       "state": "available",
-      "hash": "c745bf57c719f224d2fea61b9a8c780053a5a9267ee4a925941655ecf803997e"
+      "hash": "8bb6dcbd4b76685d2cff1a05cfbc55d5a4c302d457daf7fba38debce8545ec6a"
     },
     {
       "id": "ehepaare",
       "url": "https://www.admin.ch/de/ehepaarbesteuerung",
-      "checkedAt": "2026-11-28T23:41:43.159Z",
-      "state": "available",
-      "hash": "b3a11596e45f0ae2c4b98e8ff4a92a030460c44bfc99165736f4c4258573d8f8"
+      "checkedAt": "2026-11-29T15:36:02.543Z",
+      "state": "unavailable",
+      "error": "Source identity could not be verified",
+      "hash": null
     },
     {
       "id": "kriegsmaterial",
       "url": "https://www.admin.ch/de/kriegsmaterialgesetz",
-      "checkedAt": "2026-11-28T23:41:43.159Z",
+      "checkedAt": "2026-11-29T15:36:02.543Z",
       "state": "available",
-      "hash": "e5807570b7c2e2a39327a26a522a38efdf41c554dd7bb0d92ae1d2273d406946"
+      "hash": "9e3678ab476c1797bca8d5fa7c7cc2292783c70d034cc5149fcf9a1281cd1b72"
     },
     {
       "id": "discovery",
       "url": "https://www.admin.ch/de/eidgenoessische-abstimmungen",
-      "checkedAt": "2026-11-28T23:41:43.159Z",
+      "checkedAt": "2026-11-29T15:36:02.543Z",
       "state": "available",
-      "hash": "f33529e1d66133fdd0da813660ead62b83884bf8b2a6b4c57e4c996cdc486d34"
+      "hash": "ff922dd0da9061e22151e5b68d73f6c7cb00ccb7408e3bbd96c657acaf814766"
     }
   ]
 }
