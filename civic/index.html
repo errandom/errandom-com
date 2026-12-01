@@ -9,15 +9,17 @@
 <title>errandom Civic · Klarheit für Ihre Abstimmung</title>
 <link rel="canonical" href="https://www.errandom.com/civic/">
 <link rel="stylesheet" href="/civic/civic.css">
-<script src="/civic/civic.js" defer></script>
+<script src="/civic/civic.js" type="module"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
 <header class="site-header"><div class="wrap bar">
 <a class="brand" href="/">errandom<span>Civic</span></a>
 <nav aria-label="Hauptnavigation"><a href="#ausgabe">Kostenlos lesen</a><a href="#methodik">Unsere Methode</a><a href="#mitgliedschaft">Civic Plus</a><a href="#unterstuetzen">Unterstützen</a><a href="/civic/account/">Mein Zugang</a></nav>
+<nav class="languages" aria-label="Sprache" hidden><a data-language="de" href="?lang=de" lang="de" hreflang="de">Deutsch</a><a data-language="fr" href="?lang=fr" lang="fr" hreflang="fr">Français</a><a data-language="en" href="?lang=en" lang="en" hreflang="en">English</a></nav>
 </div></header>
 <main id="main" class="wrap" tabindex="-1">
+<p id="translation-status" class="status-note" role="status" hidden></p>
 <section class="hero">
 <div><p class="eyebrow">Unabhängige Abstimmungsinformation · Schweiz</p>
 <h1>Verstehen.<br>Belege prüfen.<br>Selbst entscheiden.</h1>
@@ -42,7 +44,7 @@
 <p class="status-note" id="source-status">Quellenstatus wird geprüft. Ein Quellenabruf ist keine redaktionelle Freigabe.</p>
 <div id="approved-briefs">
 <!-- APPROVED-BRIEFS:START -->
-<p class="status-note">Redaktionell geprüft: 2026-11-02T08:09:47.512Z · Version 1. <a href="#methodik">So arbeiten wir</a></p>
+<p class="status-note"><span>Deutsche Ausgabe redaktionell geprüft:</span> <time datetime="2026-11-02T08:09:47.512Z">2. November 2026 um 09:09</time> · Version 1. <a href="#methodik">So arbeiten wir</a></p>
 <article class="brief" id="brief-ahv">
 <p class="eyebrow">Entscheidungsbrief · Bund</p><h3>AHV-Zusatzfinanzierung</h3><p class="lead">Soll die Mehrwertsteuer einen Teil der 13. AHV-Rente finanzieren?</p>
 <div class="comparison"><section><h4>Ja bedeutet</h4>
@@ -53,17 +55,17 @@
 Die offizielle Erläuterung erwartet zusätzliche Einnahmen von etwa 1,4 Milliarden Franken jährlich. Zusammen mit dem Bundesbeitrag soll dies ungefähr die Hälfte der Zusatzkosten decken. <a href="#quelle-ahv-estimate">[Quelle]</a><br><span class="muted">Das ist eine Schätzung, keine garantierte Einnahme oder vollständige Finanzierung.</span></p><p><strong>Argument dafür · Position</strong><br>
 Bundesrat und Parlamentsmehrheit begründen ihr Ja mit der Stabilisierung der AHV und einer Verteilung der Finanzierung auf mehrere Generationen. <a href="#quelle-ahv-for">[Quelle]</a><br><span class="muted">Dies ist eine politische Begründung, kein unabhängiger Wirksamkeitsnachweis.</span></p><p><strong>Argument dagegen · Position</strong><br>
 Die parlamentarische Minderheit möchte die Finanzierung mit einer nächsten Reform verbinden, die auch strukturelle Massnahmen umfasst. <a href="#quelle-ahv-against">[Quelle]</a><br><span class="muted">Ob und wann eine solche Reform zustande käme, ist offen.</span></p></details>
-<details open><summary>Belege zu jeder Aussage</summary><p id="quelle-ahv-yes"><strong>ahv-yes · Mechanismus</strong><br>
-<a href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Die Vorlage in Kürze, Absatz 2<br>
-Einordnung: Die Erhöhung kann laut offizieller Erläuterung frühestens Anfang 2028 wirksam werden.<br><small>Quellenversion: d81c1174aee4</small></p><p id="quelle-ahv-no"><strong>ahv-no · Mechanismus</strong><br>
-<a href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Die Vorlage in Kürze, Absätze 1 und 2<br>
-Einordnung: Welche Alternative beschlossen würde, steht mit dieser Abstimmung nicht fest.<br><small>Quellenversion: d81c1174aee4</small></p><p id="quelle-ahv-estimate"><strong>ahv-estimate · Schätzung</strong><br>
-<a href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Die Vorlage in Kürze, Absatz 2<br>
-Einordnung: Das ist eine Schätzung, keine garantierte Einnahme oder vollständige Finanzierung.<br><small>Quellenversion: d81c1174aee4</small></p><p id="quelle-ahv-for"><strong>ahv-for · Position</strong><br>
-<a href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Empfehlung von Bundesrat und Parlament<br>
-Einordnung: Dies ist eine politische Begründung, kein unabhängiger Wirksamkeitsnachweis.<br><small>Quellenversion: d81c1174aee4</small></p><p id="quelle-ahv-against"><strong>ahv-against · Position</strong><br>
-<a href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Standpunkt der Minderheit im Parlament<br>
-Einordnung: Ob und wann eine solche Reform zustande käme, ist offen.<br><small>Quellenversion: d81c1174aee4</small></p></details></article><article class="brief" id="brief-feuerwerk">
+<details class="evidence-list" open><summary>Belege zu jeder Aussage</summary><p class="evidence" id="quelle-ahv-yes" data-source-version="d81c1174aee421d3f55f8f24ec8793c7e8ba8bc1e5d3639502cbd8f4ce1ac2da"><strong>Ja bedeutet · Mechanismus</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Die Vorlage in Kürze, Absatz 2<br>
+<span>Einordnung:</span> Die Erhöhung kann laut offizieller Erläuterung frühestens Anfang 2028 wirksam werden.</p><p class="evidence" id="quelle-ahv-no" data-source-version="d81c1174aee421d3f55f8f24ec8793c7e8ba8bc1e5d3639502cbd8f4ce1ac2da"><strong>Nein bedeutet · Mechanismus</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Die Vorlage in Kürze, Absätze 1 und 2<br>
+<span>Einordnung:</span> Welche Alternative beschlossen würde, steht mit dieser Abstimmung nicht fest.</p><p class="evidence" id="quelle-ahv-estimate" data-source-version="d81c1174aee421d3f55f8f24ec8793c7e8ba8bc1e5d3639502cbd8f4ce1ac2da"><strong>Was offen bleibt · Schätzung</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Die Vorlage in Kürze, Absatz 2<br>
+<span>Einordnung:</span> Das ist eine Schätzung, keine garantierte Einnahme oder vollständige Finanzierung.</p><p class="evidence" id="quelle-ahv-for" data-source-version="d81c1174aee421d3f55f8f24ec8793c7e8ba8bc1e5d3639502cbd8f4ce1ac2da"><strong>Argument dafür · Position</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Empfehlung von Bundesrat und Parlament<br>
+<span>Einordnung:</span> Dies ist eine politische Begründung, kein unabhängiger Wirksamkeitsnachweis.</p><p class="evidence" id="quelle-ahv-against" data-source-version="d81c1174aee421d3f55f8f24ec8793c7e8ba8bc1e5d3639502cbd8f4ce1ac2da"><strong>Argument dagegen · Position</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ahv-zusatzfinanzierung">Bundesrat / Bundeskanzlei: AHV-Zusatzfinanzierung</a><br>Standpunkt der Minderheit im Parlament<br>
+<span>Einordnung:</span> Ob und wann eine solche Reform zustande käme, ist offen.</p></details></article><article class="brief" id="brief-feuerwerk">
 <p class="eyebrow">Entscheidungsbrief · Bund</p><h3>Feuerwerksinitiative</h3><p class="lead">Soll lärmerzeugendes Feuerwerk national eingeschränkt werden?</p>
 <div class="comparison"><section><h4>Ja bedeutet</h4>
 <p>Die Initiative verlangt ein nationales Verbot des Verkaufs und Gebrauchs lärmerzeugender Feuerwerkskörper. Kantone könnten Ausnahmen für Anlässe von überregionaler Bedeutung bewilligen. <a href="#quelle-feuerwerk-yes">[Quelle]</a></p></section><section><h4>Nein bedeutet</h4>
@@ -73,17 +75,17 @@ Einordnung: Ob und wann eine solche Reform zustande käme, ist offen.<br><small>
 Die Initiative definiert nicht abschliessend, welche Feuerwerkskörper wegen ihres Lärms verboten würden. <a href="#quelle-feuerwerk-open">[Quelle]</a><br><span class="muted">Konkrete Produktgrenzen dürfen nicht als bereits feststehend dargestellt werden.</span></p><p><strong>Argument dafür · Position</strong><br>
 Das Initiativkomitee wirbt mit dem Schutz von Menschen, Tieren und Umwelt sowie einheitlicheren nationalen Regeln. <a href="#quelle-feuerwerk-for">[Quelle]</a><br><span class="muted">Die behauptete Schutzwirkung wird hier als Position wiedergegeben, nicht quantifiziert.</span></p><p><strong>Argument dagegen · Position</strong><br>
 Bundesrat und Parlament halten die Initiative für zu weitgehend und verweisen auf bestehende Vorschriften und lokale Einschränkungsmöglichkeiten. <a href="#quelle-feuerwerk-against">[Quelle]</a><br><span class="muted">Ob bestehende Regeln ausreichen, ist eine zentrale politische Streitfrage.</span></p></details>
-<details open><summary>Belege zu jeder Aussage</summary><p id="quelle-feuerwerk-yes"><strong>feuerwerk-yes · Mechanismus</strong><br>
-<a href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Die Vorlage in Kürze, Absatz 2<br>
-Einordnung: Die genaue Abgrenzung lärmerzeugender und lärmarmer Feuerwerkskörper muss konkretisiert werden.<br><small>Quellenversion: 4db65256e7ce</small></p><p id="quelle-feuerwerk-no"><strong>feuerwerk-no · Mechanismus</strong><br>
-<a href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Die Vorlage in Kürze, Absatz 1<br>
-Einordnung: Lokale Regeln können unterschiedlich sein und sich unabhängig von dieser Abstimmung ändern.<br><small>Quellenversion: 4db65256e7ce</small></p><p id="quelle-feuerwerk-open"><strong>feuerwerk-open · Umsetzung</strong><br>
-<a href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Die Vorlage in Kürze, Absatz 2<br>
-Einordnung: Konkrete Produktgrenzen dürfen nicht als bereits feststehend dargestellt werden.<br><small>Quellenversion: 4db65256e7ce</small></p><p id="quelle-feuerwerk-for"><strong>feuerwerk-for · Position</strong><br>
-<a href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Empfehlung des Initiativkomitees<br>
-Einordnung: Die behauptete Schutzwirkung wird hier als Position wiedergegeben, nicht quantifiziert.<br><small>Quellenversion: 4db65256e7ce</small></p><p id="quelle-feuerwerk-against"><strong>feuerwerk-against · Position</strong><br>
-<a href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Empfehlung von Bundesrat und Parlament<br>
-Einordnung: Ob bestehende Regeln ausreichen, ist eine zentrale politische Streitfrage.<br><small>Quellenversion: 4db65256e7ce</small></p></details></article><article class="brief" id="brief-ehepaare">
+<details class="evidence-list" open><summary>Belege zu jeder Aussage</summary><p class="evidence" id="quelle-feuerwerk-yes" data-source-version="4db65256e7ce5442ffc32c46f8035443397454d95e274854dd61b92f8f3c37f2"><strong>Ja bedeutet · Mechanismus</strong><br>
+<a lang="de" href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Die Vorlage in Kürze, Absatz 2<br>
+<span>Einordnung:</span> Die genaue Abgrenzung lärmerzeugender und lärmarmer Feuerwerkskörper muss konkretisiert werden.</p><p class="evidence" id="quelle-feuerwerk-no" data-source-version="4db65256e7ce5442ffc32c46f8035443397454d95e274854dd61b92f8f3c37f2"><strong>Nein bedeutet · Mechanismus</strong><br>
+<a lang="de" href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Die Vorlage in Kürze, Absatz 1<br>
+<span>Einordnung:</span> Lokale Regeln können unterschiedlich sein und sich unabhängig von dieser Abstimmung ändern.</p><p class="evidence" id="quelle-feuerwerk-open" data-source-version="4db65256e7ce5442ffc32c46f8035443397454d95e274854dd61b92f8f3c37f2"><strong>Was offen bleibt · Umsetzung</strong><br>
+<a lang="de" href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Die Vorlage in Kürze, Absatz 2<br>
+<span>Einordnung:</span> Konkrete Produktgrenzen dürfen nicht als bereits feststehend dargestellt werden.</p><p class="evidence" id="quelle-feuerwerk-for" data-source-version="4db65256e7ce5442ffc32c46f8035443397454d95e274854dd61b92f8f3c37f2"><strong>Argument dafür · Position</strong><br>
+<a lang="de" href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Empfehlung des Initiativkomitees<br>
+<span>Einordnung:</span> Die behauptete Schutzwirkung wird hier als Position wiedergegeben, nicht quantifiziert.</p><p class="evidence" id="quelle-feuerwerk-against" data-source-version="4db65256e7ce5442ffc32c46f8035443397454d95e274854dd61b92f8f3c37f2"><strong>Argument dagegen · Position</strong><br>
+<a lang="de" href="https://www.admin.ch/de/feuerwerksinitiative">Bundesrat / Bundeskanzlei: Feuerwerksinitiative</a><br>Empfehlung von Bundesrat und Parlament<br>
+<span>Einordnung:</span> Ob bestehende Regeln ausreichen, ist eine zentrale politische Streitfrage.</p></details></article><article class="brief" id="brief-ehepaare">
 <p class="eyebrow">Entscheidungsbrief · Bund</p><h3>Ehepaarbesteuerung</h3><p class="lead">Soll die gemeinsame Besteuerung von Ehepaaren beim Bund verankert werden?</p>
 <div class="comparison"><section><h4>Ja bedeutet</h4>
 <p>Die Initiative würde für die direkte Bundessteuer die gemeinsame Erfassung der Einkommen von Ehepaaren und ein Benachteiligungsverbot in der Verfassung verankern. <a href="#quelle-ehepaare-yes">[Quelle]</a></p></section><section><h4>Nein bedeutet</h4>
@@ -93,17 +95,17 @@ Einordnung: Ob bestehende Regeln ausreichen, ist eine zentrale politische Streit
 Die offizielle Erläuterung nennt je nach Umsetzung eine geschätzte jährliche Entlastung bei der direkten Bundessteuer von 680 Millionen bis 3 Milliarden Franken. <a href="#quelle-ehepaare-open">[Quelle]</a><br><span class="muted">Die Bandbreite ist umsetzungsabhängig und keine Zusage einer individuellen Steuerersparnis.</span></p><p><strong>Argument dafür · Position</strong><br>
 Das Initiativkomitee sieht in der gemeinsamen Veranlagung mit Benachteiligungsverbot eine pragmatische und gerechte Lösung für Ehepaare. <a href="#quelle-ehepaare-for">[Quelle]</a><br><span class="muted">Die Bewertung als gerecht ist eine politische Wertung.</span></p><p><strong>Argument dagegen · Position</strong><br>
 Bundesrat und Parlament verweisen auf die bereits beschlossene Individualbesteuerung und befürchten Privilegien sowie unterschiedliche Systeme bei Bund und Kantonen. <a href="#quelle-ehepaare-against">[Quelle]</a><br><span class="muted">Die tatsächlichen Folgen hängen auch von der gesetzlichen Umsetzung ab.</span></p></details>
-<details open><summary>Belege zu jeder Aussage</summary><p id="quelle-ehepaare-yes"><strong>ehepaare-yes · Mechanismus</strong><br>
-<a href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Die Vorlage in Kürze, Absatz 2<br>
-Einordnung: Das konkrete Gesetz und damit die individuellen Auswirkungen hängen von der Umsetzung ab.<br><small>Quellenversion: 9de5710a793f</small></p><p id="quelle-ehepaare-no"><strong>ehepaare-no · Mechanismus</strong><br>
-<a href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Die Vorlage in Kürze, Absätze 1 und 2<br>
-Einordnung: Laut offizieller Erläuterung ist die individuelle Besteuerung ab 2032 vorgesehen; spätere Gesetzesänderungen sind nicht ausgeschlossen.<br><small>Quellenversion: 9de5710a793f</small></p><p id="quelle-ehepaare-open"><strong>ehepaare-open · Schätzung</strong><br>
-<a href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Die Vorlage in Kürze, Absatz 2<br>
-Einordnung: Die Bandbreite ist umsetzungsabhängig und keine Zusage einer individuellen Steuerersparnis.<br><small>Quellenversion: 9de5710a793f</small></p><p id="quelle-ehepaare-for"><strong>ehepaare-for · Position</strong><br>
-<a href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Empfehlung des Initiativkomitees<br>
-Einordnung: Die Bewertung als gerecht ist eine politische Wertung.<br><small>Quellenversion: 9de5710a793f</small></p><p id="quelle-ehepaare-against"><strong>ehepaare-against · Position</strong><br>
-<a href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Empfehlung von Bundesrat und Parlament<br>
-Einordnung: Die tatsächlichen Folgen hängen auch von der gesetzlichen Umsetzung ab.<br><small>Quellenversion: 9de5710a793f</small></p></details></article><article class="brief" id="brief-kriegsmaterial">
+<details class="evidence-list" open><summary>Belege zu jeder Aussage</summary><p class="evidence" id="quelle-ehepaare-yes" data-source-version="9de5710a793f83d3f47d493e863fa278f762aa627c8a78293e34c56dbb351ff3"><strong>Ja bedeutet · Mechanismus</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Die Vorlage in Kürze, Absatz 2<br>
+<span>Einordnung:</span> Das konkrete Gesetz und damit die individuellen Auswirkungen hängen von der Umsetzung ab.</p><p class="evidence" id="quelle-ehepaare-no" data-source-version="9de5710a793f83d3f47d493e863fa278f762aa627c8a78293e34c56dbb351ff3"><strong>Nein bedeutet · Mechanismus</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Die Vorlage in Kürze, Absätze 1 und 2<br>
+<span>Einordnung:</span> Laut offizieller Erläuterung ist die individuelle Besteuerung ab 2032 vorgesehen; spätere Gesetzesänderungen sind nicht ausgeschlossen.</p><p class="evidence" id="quelle-ehepaare-open" data-source-version="9de5710a793f83d3f47d493e863fa278f762aa627c8a78293e34c56dbb351ff3"><strong>Was offen bleibt · Schätzung</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Die Vorlage in Kürze, Absatz 2<br>
+<span>Einordnung:</span> Die Bandbreite ist umsetzungsabhängig und keine Zusage einer individuellen Steuerersparnis.</p><p class="evidence" id="quelle-ehepaare-for" data-source-version="9de5710a793f83d3f47d493e863fa278f762aa627c8a78293e34c56dbb351ff3"><strong>Argument dafür · Position</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Empfehlung des Initiativkomitees<br>
+<span>Einordnung:</span> Die Bewertung als gerecht ist eine politische Wertung.</p><p class="evidence" id="quelle-ehepaare-against" data-source-version="9de5710a793f83d3f47d493e863fa278f762aa627c8a78293e34c56dbb351ff3"><strong>Argument dagegen · Position</strong><br>
+<a lang="de" href="https://www.admin.ch/de/ehepaarbesteuerung">Bundesrat / Bundeskanzlei: Ehepaarbesteuerung</a><br>Empfehlung von Bundesrat und Parlament<br>
+<span>Einordnung:</span> Die tatsächlichen Folgen hängen auch von der gesetzlichen Umsetzung ab.</p></details></article><article class="brief" id="brief-kriegsmaterial">
 <p class="eyebrow">Entscheidungsbrief · Bund</p><h3>Kriegsmaterialgesetz</h3><p class="lead">Sollen die Exportbedingungen für Kriegsmaterial geändert werden?</p>
 <div class="comparison"><section><h4>Ja bedeutet</h4>
 <p>Die Änderung erweitert unter Bedingungen Exportmöglichkeiten an Partnerstaaten in bewaffneten Konflikten. Sie schafft eine Abweichungskompetenz bei ausserordentlichen Umständen und verändert Zusicherungen zur Weitergabe. <a href="#quelle-kriegsmaterial-yes">[Quelle]</a></p></section><section><h4>Nein bedeutet</h4>
@@ -113,17 +115,17 @@ Einordnung: Die tatsächlichen Folgen hängen auch von der gesetzlichen Umsetzun
 Die Vorlage regelt Bewilligungsmöglichkeiten; konkrete Folgen für Sicherheit, Exportvolumen oder Weitergaberisiken lassen sich daraus allein nicht als garantiert ableiten. <a href="#quelle-kriegsmaterial-open">[Quelle]</a><br><span class="muted">Wirkungsprognosen hängen von künftigen Entscheiden und dem internationalen Umfeld ab.</span></p><p><strong>Argument dafür · Position</strong><br>
 Bundesrat und Parlament begründen ihr Ja mit Exportmöglichkeiten an Partnerstaaten und dem Erhalt einer wettbewerbsfähigen inländischen Rüstungsindustrie. <a href="#quelle-kriegsmaterial-for">[Quelle]</a><br><span class="muted">Der Zusammenhang mit der Verteidigungsfähigkeit ist eine politische Begründung.</span></p><p><strong>Argument dagegen · Position</strong><br>
 Das Referendumskomitee befürchtet problematische Verkäufe und Weitergaben sowie höhere Risiken, dass Waffen in Kriegen oder bei Terrorgruppen eingesetzt werden. <a href="#quelle-kriegsmaterial-against">[Quelle]</a><br><span class="muted">Diese Risiken sind die Position des Komitees, keine hier belegte quantitative Vorhersage.</span></p></details>
-<details open><summary>Belege zu jeder Aussage</summary><p id="quelle-kriegsmaterial-yes"><strong>kriegsmaterial-yes · Mechanismus</strong><br>
-<a href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Die Vorlage in Kürze, Absatz 2<br>
-Einordnung: Neutralitätsrecht, Menschenrechte und internationale Verpflichtungen gelten weiter; konkrete Bewilligungen sind Einzelfallentscheide.<br><small>Quellenversion: e81d833f7d8c</small></p><p id="quelle-kriegsmaterial-no"><strong>kriegsmaterial-no · Mechanismus</strong><br>
-<a href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Die Vorlage in Kürze, Absätze 1 und 2<br>
-Einordnung: Ein Nein entscheidet nicht über jede einzelne spätere Exportbewilligung.<br><small>Quellenversion: e81d833f7d8c</small></p><p id="quelle-kriegsmaterial-open"><strong>kriegsmaterial-open · Prognose</strong><br>
-<a href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Die Vorlage in Kürze und beide Empfehlungen<br>
-Einordnung: Wirkungsprognosen hängen von künftigen Entscheiden und dem internationalen Umfeld ab.<br><small>Quellenversion: e81d833f7d8c</small></p><p id="quelle-kriegsmaterial-for"><strong>kriegsmaterial-for · Position</strong><br>
-<a href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Empfehlung von Bundesrat und Parlament<br>
-Einordnung: Der Zusammenhang mit der Verteidigungsfähigkeit ist eine politische Begründung.<br><small>Quellenversion: e81d833f7d8c</small></p><p id="quelle-kriegsmaterial-against"><strong>kriegsmaterial-against · Position</strong><br>
-<a href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Empfehlung des Referendumskomitees<br>
-Einordnung: Diese Risiken sind die Position des Komitees, keine hier belegte quantitative Vorhersage.<br><small>Quellenversion: e81d833f7d8c</small></p></details></article>
+<details class="evidence-list" open><summary>Belege zu jeder Aussage</summary><p class="evidence" id="quelle-kriegsmaterial-yes" data-source-version="e81d833f7d8c1bcd33c66cd73bcd3cf6d3b4f2d980940f75c157ecd72da865ca"><strong>Ja bedeutet · Mechanismus</strong><br>
+<a lang="de" href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Die Vorlage in Kürze, Absatz 2<br>
+<span>Einordnung:</span> Neutralitätsrecht, Menschenrechte und internationale Verpflichtungen gelten weiter; konkrete Bewilligungen sind Einzelfallentscheide.</p><p class="evidence" id="quelle-kriegsmaterial-no" data-source-version="e81d833f7d8c1bcd33c66cd73bcd3cf6d3b4f2d980940f75c157ecd72da865ca"><strong>Nein bedeutet · Mechanismus</strong><br>
+<a lang="de" href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Die Vorlage in Kürze, Absätze 1 und 2<br>
+<span>Einordnung:</span> Ein Nein entscheidet nicht über jede einzelne spätere Exportbewilligung.</p><p class="evidence" id="quelle-kriegsmaterial-open" data-source-version="e81d833f7d8c1bcd33c66cd73bcd3cf6d3b4f2d980940f75c157ecd72da865ca"><strong>Was offen bleibt · Prognose</strong><br>
+<a lang="de" href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Die Vorlage in Kürze und beide Empfehlungen<br>
+<span>Einordnung:</span> Wirkungsprognosen hängen von künftigen Entscheiden und dem internationalen Umfeld ab.</p><p class="evidence" id="quelle-kriegsmaterial-for" data-source-version="e81d833f7d8c1bcd33c66cd73bcd3cf6d3b4f2d980940f75c157ecd72da865ca"><strong>Argument dafür · Position</strong><br>
+<a lang="de" href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Empfehlung von Bundesrat und Parlament<br>
+<span>Einordnung:</span> Der Zusammenhang mit der Verteidigungsfähigkeit ist eine politische Begründung.</p><p class="evidence" id="quelle-kriegsmaterial-against" data-source-version="e81d833f7d8c1bcd33c66cd73bcd3cf6d3b4f2d980940f75c157ecd72da865ca"><strong>Argument dagegen · Position</strong><br>
+<a lang="de" href="https://www.admin.ch/de/kriegsmaterialgesetz">Bundesrat / Bundeskanzlei: Kriegsmaterialgesetz</a><br>Empfehlung des Referendumskomitees<br>
+<span>Einordnung:</span> Diese Risiken sind die Position des Komitees, keine hier belegte quantitative Vorhersage.</p></details></article>
 
 
 <!-- APPROVED-BRIEFS:END -->
@@ -134,7 +136,7 @@ Einordnung: Diese Risiken sind die Position des Komitees, keine hier belegte qua
 <div class="reading-steps">
 <div><h3>1 Minute: die Entscheidung</h3><p>Die Frage, der Unterschied zwischen Ja und Nein und die wichtigsten Grenzen der Aussage.</p></div>
 <div><h3>5 Minuten: die Abwägung</h3><p>Mechanismus, betroffene Gruppen, zugeschriebene Argumente und offene Umsetzungsfragen.</p></div>
-<div><h3>Nachprüfen: die Evidenz</h3><p>Zu jeder Aussage der Herausgeber, das Dokument, die relevante Stelle und die Quellenversion.</p></div>
+<div><h3>Nachprüfen: die Evidenz</h3><p>Zu jeder Aussage der Herausgeber, das Dokument, die relevante Stelle und die Einordnung. Technische Quellenkennungen bleiben im Hintergrund nachvollziehbar.</p></div>
 </div>
 <p class="micro">Alle drei Lesetiefen gehören zum kostenlosen Angebot. Die Zeitangaben sind Orientierung, keine gemessenen Lesezeiten.</p>
 </section>
@@ -148,7 +150,7 @@ Einordnung: Diese Risiken sind die Position des Komitees, keine hier belegte qua
 <ul class="check-list"><li>Ein vertiefendes Dossier je Vorlage: Entscheidungslogik, hypothetische Szenarien und Evidenzlücken</li><li>Die vollständige freigegebene Vertiefung direkt in Ihrer E-Mail, geplant sieben Tage vor der Abstimmung</li><li>Eine zweite, kürzere Vorbereitung mit Prüffragen, geplant zwei Tage vorher</li><li>Dossier im persönlichen Zugang und als druckbares Paket mit Entscheidungsblättern</li><li>Freigegebene Korrekturhinweise und überprüfte Nachwahl-Einordnung</li><li>Die monatliche Übersicht bleibt auch für kostenlose E-Mail-Abonnenten verfügbar</li></ul>
 <a class="button" id="plus-action" href="#start">Interesse an Civic Plus anmelden</a><p class="micro">Noch kein Verkauf: Abrechnung und Versand müssen vor dem Start verbunden werden. Keine Zahlung, kein automatisches Abo durch eine Interessensmeldung.</p></article>
 </div>
-<p class="micro">Startumfang: eidgenössische Vorlagen auf Deutsch. Weitere Sprachen und lokale Abdeckung sind nicht im ersten Angebot zugesichert. E-Mail-Präferenzen sind getrennt von der Kündigung einer bezahlten Mitgliedschaft.</p>
+<p class="micro">Die öffentliche Ausgabe bietet Deutsch sowie französische und englische Übersetzungen zur Prüfung. E-Mail-Angebot und Civic Plus sind zum Start auf Deutsch geplant; lokale Abdeckung ist nicht zugesichert. E-Mail-Präferenzen sind getrennt von der Kündigung einer bezahlten Mitgliedschaft.</p>
 <details><summary>Was steht im Plus-Dossier, das im kostenlosen Brief nicht steht?</summary><p>Der kostenlose Brief erklärt Ja und Nein, Positionen, Belege und Unsicherheit. Plus führt Sie durch die Abwägung: Welche Annahme trägt das Argument? Was würde sich unter einer anderen Umsetzung ändern? Welche Information fehlt noch, und welche Frage sollten Sie für sich beantworten?</p><p>Vertiefte Ausgaben erscheinen erst nach redaktioneller Freigabe. Analysen und hypothetische Szenarien werden als solche gekennzeichnet und auf öffentliche Ausgangsaussagen zurückgeführt. Auch dieser Inhalt benötigt eine Freigabe der exakten Version. Sie erhalten keine persönliche Abstimmungsempfehlung.</p></details>
 </section>
 <section class="section" id="unterstuetzen">

@@ -19,6 +19,10 @@ button,a,input,select,summary{touch-action:manipulation}
 .brand span{color:#fff;font-size:14px;letter-spacing:0;margin-left:14px}
 nav{display:flex;gap:22px;flex-wrap:wrap}
 nav a{color:#edf0f6;font-size:14px;padding-block:8px}
+.site-header .bar{flex-wrap:wrap}
+.languages{gap:6px}
+.languages a{border:1px solid #526075;border-radius:6px;padding:8px 12px;text-decoration:none;min-height:44px}
+.languages a[aria-current=page]{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:700}
 h1,h2,h3,h4{font-family:var(--title);line-height:1.2;overflow-wrap:anywhere}
 h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.045em;margin:0 0 24px}
 h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;margin:0 0 20px}
@@ -67,6 +71,9 @@ p{margin:0 0 18px}
 details{border-top:1px solid var(--line);padding-block:15px}
 summary{cursor:pointer;font-weight:650;padding:4px}
 details p{margin:18px 4px 8px;font-size:15px}
+.brief .evidence{padding:16px 18px;border-left:3px solid var(--line);background:var(--paper);overflow-wrap:anywhere}
+.evidence strong{display:inline-block;margin-bottom:8px}
+.evidence:target{border-color:#9a792f;background:#f4ecda}
 .form-panel{max-width:660px;background:white;border:1px solid var(--line);border-radius:14px;padding:28px}
 .field{margin-bottom:20px}
 label{display:block;font-weight:600;font-size:15px;margin-bottom:7px}
