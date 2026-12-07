@@ -1,31 +1,31 @@
 {
-  "checkedAt": "2026-12-06T15:41:31.931Z",
+  "checkedAt": "2026-12-07T00:16:07.280Z",
   "results": [
     {
       "id": "ballot",
       "url": "https://www.admin.ch/de/volksabstimmung-vom-29-november-2026",
-      "checkedAt": "2026-12-06T15:41:31.931Z",
+      "checkedAt": "2026-12-07T00:16:07.280Z",
       "state": "available",
       "hash": "13dc6a4b1c9d26fd46b17a0d315a6603a2381b0726101f5cd28c180c0dd40dda"
     },
     {
       "id": "ahv",
       "url": "https://www.admin.ch/de/ahv-zusatzfinanzierung",
-      "checkedAt": "2026-12-06T15:41:31.931Z",
+      "checkedAt": "2026-12-07T00:16:07.280Z",
       "state": "available",
       "hash": "42fdde1f86649a3f44692822055ffdda8ae6ec8e7acf27cfee85909c3047826d"
     },
     {
       "id": "feuerwerk",
       "url": "https://www.admin.ch/de/feuerwerksinitiative",
-      "checkedAt": "2026-12-06T15:41:31.931Z",
+      "checkedAt": "2026-12-07T00:16:07.280Z",
       "state": "available",
       "hash": "8bb6dcbd4b76685d2cff1a05cfbc55d5a4c302d457daf7fba38debce8545ec6a"
     },
     {
       "id": "ehepaare",
       "url": "https://www.admin.ch/de/ehepaarbesteuerung",
-      "checkedAt": "2026-12-06T15:41:31.931Z",
+      "checkedAt": "2026-12-07T00:16:07.280Z",
       "state": "unavailable",
       "error": "Source identity could not be verified",
       "hash": null
@@ -33,14 +33,14 @@
     {
       "id": "kriegsmaterial",
       "url": "https://www.admin.ch/de/kriegsmaterialgesetz",
-      "checkedAt": "2026-12-06T15:41:31.931Z",
+      "checkedAt": "2026-12-07T00:16:07.280Z",
       "state": "available",
       "hash": "9e3678ab476c1797bca8d5fa7c7cc2292783c70d034cc5149fcf9a1281cd1b72"
     },
     {
       "id": "discovery",
       "url": "https://www.admin.ch/de/eidgenoessische-abstimmungen",
-      "checkedAt": "2026-12-06T15:41:31.931Z",
+      "checkedAt": "2026-12-07T00:16:07.280Z",
       "state": "available",
       "hash": "ff922dd0da9061e22151e5b68d73f6c7cb00ccb7408e3bbd96c657acaf814766"
     }
